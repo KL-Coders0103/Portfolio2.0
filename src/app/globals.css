@@ -1,26 +1,70 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
+@custom-variant dark (&:where(.dark, .dark *));
 
+/*
+  Revised A — Pine + Apricot + Sand
+  Every UI color reads from these tokens. Retune the whole site here.
+*/
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-bg:      var(--bg);
+  --color-surface: var(--surface);
+  --color-ink:     var(--ink);
+  --color-muted:   var(--muted);
+  --color-link:    var(--link);
+  --color-cta:     var(--cta);
+  --color-on-cta:  var(--on-cta);
+  --color-chip:    var(--chip);
+  --color-on-chip: var(--on-chip);
+  --color-line:    var(--line);
+  --color-tile:    var(--tile);
+  --color-success: var(--success);
+  --color-error:   var(--error);
+
+  --font-sans: var(--font-inter);
+  --font-mono: var(--font-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+:root {
+  --bg: #F5EFE3;
+  --surface: #FFFFFF;
+  --ink: #12302A;
+  --muted: #4E6B60;
+  --link: #0E4A3F;
+  --cta: #E8763F;
+  --on-cta: #2A1206;
+  --chip: #E8B54A;
+  --on-chip: #3A2A06;
+  --line: #E3D9C6;
+  --tile: #EFE4CF;
+  --success: #0E7C5A;
+  --error: #B04A28;
+  color-scheme: light;
+}
+
+.dark {
+  --bg: #08211C;
+  --surface: #0E2F28;
+  --ink: #F4F1E6;
+  --muted: #A6C2B4;
+  --link: #6FD3B8;
+  --cta: #FF9A6B;
+  --on-cta: #2A1206;
+  --chip: #F2C462;
+  --on-chip: #3A2A06;
+  --line: #1B4438;
+  --tile: #123029;
+  --success: #6FD3B8;
+  --error: #FF9A6B;
+  color-scheme: dark;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 4.5rem;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--bg);
+  color: var(--ink);
 }
