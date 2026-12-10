@@ -198,88 +198,88 @@ export const projectsData: ProjectCaseStudy[] = [
       "Validated end-to-end CRUD and API integration.",
     ],
   },
-  {
-    slug: "worko",
-    title: "Worko",
-    tagline: "Mobile service marketplace pairing reel-style discovery with payment-gated job matching.",
-    category: "Mobile & SaaS",
-    role: "Product Architect & Full-Stack Developer",
-    thumbnail: "/images/projects/Worko Thumbnail.png",
-    coverImage: "/images/projects/Worko Cover.png",
-    timeline: "2026",
-    featured: true,
-    techStack: ["React Native", "TypeScript", "NestJS", "PostgreSQL", "Prisma", "Socket.IO", "Redis"],
-    githubUrl: "https://github.com/KL-Coders0103/Worko",
-    metrics: [
-      "Payment-Before-Match Gate",
-      "Reel Discovery + Bookings",
-      "Real-Time Socket Updates",
-    ],
-    problem:
-      "Hiring local service workers often means chasing unverified leads, and matching workers to unpaid or fake requests wastes everyone's time.",
-    solution:
-      "Designed Worko so users can browse worker reels and post requests, while worker matching only triggers after payment verification.",
-    architecture: [
-      "React Native + TypeScript mobile app for clients and workers.",
-      "NestJS backend with PostgreSQL + Prisma, Redis, and Socket.IO.",
-      "Payment verification gate before dispatching match events.",
-    ],
-    challenges: [
-      {
-        challenge: "Preventing worker matching from running before payment succeeds.",
-        resolution: "Gated match triggers behind verified payment state transitions.",
-      },
-      {
-        challenge: "Keeping casual reel browsing separate from committed bookings.",
-        resolution: "Isolated discovery feed state from explicit service request/booking flows.",
-      },
-    ],
-    outcomes: [
-      "Designed a modular mobile + NestJS architecture for on-demand work.",
-      "Implemented payment-gated matching and real-time event flows.",
-    ],
-  },
-  {
-    slug: "cn-master",
-    title: "CN Master",
-    tagline: "Mobile Computer Networks learning app with quizzes, streaks, and AI study help.",
-    category: "Mobile & EdTech",
-    role: "Creator & Full-Stack Mobile Developer",
-    thumbnail: "/images/projects/CN Master Thumbnail.png",
-    coverImage: "/images/projects/CN Master Cover.png",
-    timeline: "2026",
-    featured: true,
-    techStack: ["React Native", "TypeScript", "Expo Dev Client", "NestJS", "PostgreSQL", "Prisma", "Ollama"],
-    githubUrl: "https://github.com/KL-Coders0103/CNMaster",
-    metrics: [
-      "Chapters & Quizzes",
-      "OTP + Google Auth",
-      "Expo Dev Client + Ollama",
-    ],
-    problem:
-      "Reading long Computer Networks notes passively doesn't help much when preparing for exams or interviews.",
-    solution:
-      "Built CN Master as a mobile app with bite-sized chapters, quizzes, progress tracking, and an AI-assisted study flow.",
-    architecture: [
-      "React Native + TypeScript app running on Expo Development Builds with Zustand.",
-      "NestJS + PostgreSQL + Prisma backend with OTP and Google Sign-In.",
-      "Local Ollama integration for experimenting with AI study assistance.",
-    ],
-    challenges: [
-      {
-        challenge: "Testing native sign-in/auth modules on a real Android device.",
-        resolution: "Switched to Expo Development Builds (`expo-dev-client`) instead of Expo Go.",
-      },
-      {
-        challenge: "Supporting more than one subject later without rewriting the schema.",
-        resolution: "Modeled content hierarchically (subject → chapter → quiz/progress) in PostgreSQL.",
-      },
-    ],
-    outcomes: [
-      "Shipped a mobile learning app tested on a physical Android device.",
-      "Built a reusable chapter/quiz data model and local-LLM experiment path.",
-    ],
-  },
+  // {
+  //   slug: "worko",
+  //   title: "Worko",
+  //   tagline: "Mobile service marketplace pairing reel-style discovery with payment-gated job matching.",
+  //   category: "Mobile & SaaS",
+  //   role: "Product Architect & Full-Stack Developer",
+  //   thumbnail: "/images/projects/Worko Thumbnail.png",
+  //   coverImage: "/images/projects/Worko Cover.png",
+  //   timeline: "2026",
+  //   featured: true,
+  //   techStack: ["React Native", "TypeScript", "NestJS", "PostgreSQL", "Prisma", "Socket.IO", "Redis"],
+  //   githubUrl: "https://github.com/KL-Coders0103/Worko",
+  //   metrics: [
+  //     "Payment-Before-Match Gate",
+  //     "Reel Discovery + Bookings",
+  //     "Real-Time Socket Updates",
+  //   ],
+  //   problem:
+  //     "Hiring local service workers often means chasing unverified leads, and matching workers to unpaid or fake requests wastes everyone's time.",
+  //   solution:
+  //     "Designed Worko so users can browse worker reels and post requests, while worker matching only triggers after payment verification.",
+  //   architecture: [
+  //     "React Native + TypeScript mobile app for clients and workers.",
+  //     "NestJS backend with PostgreSQL + Prisma, Redis, and Socket.IO.",
+  //     "Payment verification gate before dispatching match events.",
+  //   ],
+  //   challenges: [
+  //     {
+  //       challenge: "Preventing worker matching from running before payment succeeds.",
+  //       resolution: "Gated match triggers behind verified payment state transitions.",
+  //     },
+  //     {
+  //       challenge: "Keeping casual reel browsing separate from committed bookings.",
+  //       resolution: "Isolated discovery feed state from explicit service request/booking flows.",
+  //     },
+  //   ],
+  //   outcomes: [
+  //     "Designed a modular mobile + NestJS architecture for on-demand work.",
+  //     "Implemented payment-gated matching and real-time event flows.",
+  //   ],
+  // },
+  // {
+  //   slug: "cn-master",
+  //   title: "CN Master",
+  //   tagline: "Mobile Computer Networks learning app with quizzes, streaks, and AI study help.",
+  //   category: "Mobile & EdTech",
+  //   role: "Creator & Full-Stack Mobile Developer",
+  //   thumbnail: "/images/projects/CN Master Thumbnail.png",
+  //   coverImage: "/images/projects/CN Master Cover.png",
+  //   timeline: "2026",
+  //   featured: true,
+  //   techStack: ["React Native", "TypeScript", "Expo Dev Client", "NestJS", "PostgreSQL", "Prisma", "Ollama"],
+  //   githubUrl: "https://github.com/KL-Coders0103/CNMaster",
+  //   metrics: [
+  //     "Chapters & Quizzes",
+  //     "OTP + Google Auth",
+  //     "Expo Dev Client + Ollama",
+  //   ],
+  //   problem:
+  //     "Reading long Computer Networks notes passively doesn't help much when preparing for exams or interviews.",
+  //   solution:
+  //     "Built CN Master as a mobile app with bite-sized chapters, quizzes, progress tracking, and an AI-assisted study flow.",
+  //   architecture: [
+  //     "React Native + TypeScript app running on Expo Development Builds with Zustand.",
+  //     "NestJS + PostgreSQL + Prisma backend with OTP and Google Sign-In.",
+  //     "Local Ollama integration for experimenting with AI study assistance.",
+  //   ],
+  //   challenges: [
+  //     {
+  //       challenge: "Testing native sign-in/auth modules on a real Android device.",
+  //       resolution: "Switched to Expo Development Builds (`expo-dev-client`) instead of Expo Go.",
+  //     },
+  //     {
+  //       challenge: "Supporting more than one subject later without rewriting the schema.",
+  //       resolution: "Modeled content hierarchically (subject → chapter → quiz/progress) in PostgreSQL.",
+  //     },
+  //   ],
+  //   outcomes: [
+  //     "Shipped a mobile learning app tested on a physical Android device.",
+  //     "Built a reusable chapter/quiz data model and local-LLM experiment path.",
+  //   ],
+  // },
 ];
 
 export function getProjectBySlug(slug: string): ProjectCaseStudy | undefined {
